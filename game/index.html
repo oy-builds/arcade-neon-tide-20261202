@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="NEON TIDE — Lantern Run: an original arcade game. Steer a skiff on a rising neon tide, dodge the reefs, catch the lanterns.">
+<title>NEON TIDE — Lantern Run</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    background: #04060f;
+    overflow: hidden;
+  }
+  body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "Courier New", ui-monospace, monospace;
+  }
+  #game {
+    display: block;
+    width: min(100vw, 133.333vh);
+    height: min(100vh, 75vw);
+    background: #04060f;
+    image-rendering: auto;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="960" height="640"></canvas>
+<noscript><p style="color:#e8fbff;text-align:center">NEON TIDE needs JavaScript to sail.</p></noscript>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
